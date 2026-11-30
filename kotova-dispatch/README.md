@@ -2,8 +2,7 @@
 
 Selaimessa toimiva minidemo kotisiivousyrityksen päivittäiseen työnjohtoon ja poikkeustilanteiden hallintaan.
 
-- **Demolinkki:** [Lisää Vercel-osoite tähän] (ei vaadi kirjautumista)
-- **Lähdekoodi:** [Lisää GitHub-osoite tähän]
+- **Demolinkki:** [(https://kotova-demo.vercel.app/)] (ei vaadi kirjautumista)
 
 ## Ratkaistu ongelma
 
